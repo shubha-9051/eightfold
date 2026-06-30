@@ -1,4 +1,4 @@
-
+## Video Link: https://drive.google.com/file/d/1ff4800YzM7AQIhNrYOezEraJYrQnPj0r/view
 ## Requirements
 
 - Python ≥ 3.12, [uv](https://docs.astral.sh/uv/)
