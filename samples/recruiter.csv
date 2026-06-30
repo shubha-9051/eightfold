@@ -1,0 +1,7 @@
+name,email,phone,current_company,title
+Jane Doe,jane.doe@example.com,(415) 555-0182,Acme Corp,Senior Software Engineer
+John Smith,john.smith@example.com,+44 20 7946 0958,Globex Ltd,Engineering Manager
+Maria Garcia,maria.garcia@example.com,not-a-phone,,Data Scientist
+Bob Lee,,555,Initech,
+Aryan Kumar,aryanjaiswal2018@gmail.com,+91 9142594300,,,
+Shubhajit Mandal,shubhajit2003@gmail.com,+91 9123721048,Akatsuki AI Technologies,Software Developer

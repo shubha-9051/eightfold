@@ -1,0 +1,16 @@
+Alex Turner
+Berlin, Germany
+alex.turner@example.com | +49 30 901820
+
+Summary
+Frontend engineer who loves design systems and accessibility.
+
+Experience
+Frontend Engineer, Umbrella GmbH (Feb 2021 - Present)
+Shipped the company-wide component library.
+
+Education
+B.A. in Design, Technical University of Berlin, 2018
+
+Skills
+JavaScript, TypeScript, React, CSS, HTML
